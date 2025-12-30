@@ -1,0 +1,11 @@
+label,description
+1,"We developed a novel algorithm to reduce database query latency by 40% using a custom indexing strategy. We faced uncertainty regarding memory consumption and iterated through three different caching mechanisms before stabilizing the system."
+0,"Routine maintenance of the legacy payroll system. We updated the user interface colors to match the new company branding guidelines and fixed minor typos in the documentation."
+1,"Designed a high-frequency trading bot. The primary technical challenge was minimizing network jitter. We conducted multiple A/B tests with different packet structures to determine the optimal configuration for sub-millisecond execution."
+0,"Installed Microsoft Office 365 across all company workstations and set up user accounts. Provided standard training to employees on how to use Excel and Word."
+1,"Created a machine learning model to predict supply chain disruptions. We experimented with Random Forest and LSTM neural networks. The process involved significant trial and error to handle missing sensor data."
+0,"Replaced the hard drives in the server room with larger capacity SSDs. No software changes were made, and the hardware was standard off-the-shelf components."
+1,"Developed a prototype for a biodegradable plastic alternative. We tested various chemical compositions to achieve the desired tensile strength while maintaining compostability. Several formulations failed before we found a viable candidate."
+0,"Changed the font size on the company website landing page to improve readability. Also updated the copyright year in the footer."
+1,"Architected a serverless microservices backend to handle variable traffic loads. We had to prove that the cold-start time of lambda functions would not degrade user experience, requiring custom pre-warming scripts."
+0,"Generated monthly financial reports using standard accounting software. The process followed established procedures with no technical deviations."

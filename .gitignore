@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder (Dependencies are in requirements.txt)
+venv/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore MacOS specific system files (if you are on Mac)
+.DS_Store
+
+# Optional: We will ALLOW the .pkl file for this specific portfolio 
+# project so recruiters can run it immediately. 
+# In a real enterprise app, models usually go to S3 or Artifactory.
