@@ -1,15 +1,3 @@
-You are absolutely right. A repository without a `README.md` is like a product without a label—recruiters won't know what it does or why it's impressive.
-
-In the industry, the README is often the **only** thing a hiring manager reads. It needs to communicate "Business Value" immediately.
-
-### Step 5: Create the README
-
-**Action Items:**
-
-1. In your project root folder, create a file named `README.md` (the `.md` extension is crucial).
-2. Paste the following professional template into it. I have written this to highlight the "EY/Fintech" relevance.
-
-```markdown
 # R&D Tax Credit Eligibility Classifier
 
 A Natural Language Processing (NLP) tool designed to automate the screening of engineering project descriptions for **Section 41 R&D Tax Credit** eligibility.
